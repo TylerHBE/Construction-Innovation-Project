@@ -1,0 +1,15 @@
+{
+  "name": "constructioninnovationsproject",
+  "version": "1.0.0",
+  "description": "Monorepo for all development of the Construction Innovation Project",
+  "license": "ISC",
+  "author": "Tyler Hickerson, Bobby Woodard",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
+}
